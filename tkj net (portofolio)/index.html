@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>TKJ-Net | Layanan Internet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">TKJ-Net</div>
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#paket">Paket</a>
+        <a href="#pesan">Pesan Sekarang</a>
+    </nav>
+</header>
+
+<section id="beranda" class="hero">
+    <h1>Internet Cepat & Stabil untuk Kebutuhan Jaringan Anda</h1>
+    <p>Layanan profesional dengan kualitas terbaik untuk rumah dan bisnis.</p>
+    <div class="identity">
+        <p><strong>Nama:</strong> Gabriela Jihan Gracia</p>
+        <p><strong>Kelas:</strong> XI TKJ 2</p>
+        <p><strong>No Absen:</strong> 12</p>
+        <p><strong>Sekolah:</strong> SMKN 1 Kediri</p>
+    </div>
+</section>
+
+<section id="paket" class="paket-section">
+    <h2>Paket Layanan</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Bronze</h3>
+            <p>10 Mbps</p>
+            <p class="price">Rp 200.000</p>
+        </div>
+
+        <div class="card">
+            <h3>Silver</h3>
+            <p>20 Mbps</p>
+            <p class="price">Rp 350.000</p>
+        </div>
+
+        <div class="card">
+            <h3>Gold</h3>
+            <p>50 Mbps</p>
+            <p class="price">Rp 500.000</p>
+        </div>
+    </div>
+</section>
+
+<section id="pesan" class="form-section">
+    <h2>Form Pemesanan</h2>
+
+    <form id="orderForm">
+        <input type="text" id="nama" placeholder="Nama Lengkap">
+        <textarea id="alamat" placeholder="Alamat Pemasangan"></textarea>
+
+        <select id="paketSelect">
+            <option value="">-- Pilih Paket --</option>
+            <option value="200000">Bronze - 10 Mbps</option>
+            <option value="350000">Silver - 20 Mbps</option>
+            <option value="500000">Gold - 50 Mbps</option>
+        </select>
+
+        <button type="button" onclick="hitungTotal()">Hitung Total Harga</button>
+        <div id="totalBiaya"></div>
+
+        <button type="submit">Kirim Pesanan</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 TKJ-Net | SMKN 1 Kediri</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
